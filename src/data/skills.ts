@@ -7,11 +7,11 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     title: "Frontend & Mobile",
-    skills: ["React.js", "Flutter", "Redux", "Tailwind CSS", "Bootstrap", "HTML/CSS"],
+    skills: ["React.js", "Flutter", "Redux", "Provider", "Tailwind CSS", "Bootstrap", "HTML/CSS"],
   },
   {
     title: "Backend",
-    skills: ["Node.js", "Express.js", "ASP.NET", "REST APIs", "WebSockets", "JWT / OAuth"],
+    skills: ["Node.js", "Express.js", "ASP.NET", "REST APIs", "WebSockets", "JWT / OAuth", "Stripe"],
   },
   {
     title: "Databases",
@@ -19,7 +19,7 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     title: "Cloud & DevOps",
-    skills: ["AWS (EC2, S3, Lightsail)", "CloudWatch", "Lambda", "Docker", "Kubernetes", "NGINX", "CI/CD"],
+    skills: ["AWS (EC2, S3, SES, Lightsail)", "CloudWatch", "Lambda", "Docker", "Kubernetes", "NGINX", "CI/CD"],
   },
   {
     title: "Testing & QA",
@@ -35,7 +35,8 @@ export const skillGroups: SkillGroup[] = [
       "OOP & SOLID Principles",
       "Data Structures & Algorithms",
       "Microservices",
-      "AI-Assisted Development",
+      "Performance Optimization",
+      "Agentic Development",
     ],
   },
 ];

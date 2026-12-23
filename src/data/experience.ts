@@ -2,32 +2,46 @@ import type { ExperienceEntry } from "../types";
 
 export const experience: ExperienceEntry[] = [
   {
-    role: "Trainee Software Engineer",
     company: "Virstack Pvt Ltd",
-    start: "Dec 2025",
-    end: "Present",
-    current: true,
-    bullets: [
-      "Developed end-to-end project modules, contributing to planning, ER design, development, and production release with senior developers.",
-      "Designed and optimized scalable RESTful APIs and modular application architectures, improving performance and long-term maintainability.",
-      "Built a Bluetooth GATT server enabling data transfer between mobile devices and VR glasses, and worked with WebSockets for real-time communication.",
-      "Contributed to AI-integrated solutions and managed cloud deployments, TestFlight releases, App Store submissions, and DevOps workflows with Docker, AWS, NGINX, and CI/CD, streamlining releases within agile international teams.",
-       "Wrote unit and integration tests to ensure code quality and reliability, validating features before production release.",
+    summary: "Building full-stack web and mobile products with agile international teams.",
+    roles: [
+      {
+        role: "Associate Software Engineer",
+        start: "Jul 2026",
+        end: "Present",
+        current: true,
+        bullets: [
+          "Integrated a third-party trading-card API into a mobile and web marketplace, with caching and rate limiting for faster responses.",
+          "Engineered real-time live auctions and chat with WebSockets and atomic Redis locking, plus Stripe subscription billing.",
+          "Led technical discovery of Flutter Flame, Rive, and Tiled, defining the architecture roadmap for an in-app game module.",
+          "Introduced Graphify, a knowledge-graph tool, into the team's AI coding workflow, significantly reducing assistant token usage.",
+        ],
+        tech: ["MERN", "Flutter/Dart", "WebSockets", "Redis", "Stripe", "Flame"],
+      },
+      {
+        role: "Trainee Software Engineer",
+        start: "Dec 2025",
+        end: "Jun 2026",
+        current: false,
+        bullets: [
+          "Built a Bluetooth GATT server as an Android (AAR) library, streaming real-time JSON data between a golf app and AR smart glasses.",
+          "Developed end-to-end modules from ER design to release, including Flutter animations, guided audio, and rewards for a mindfulness app.",
+          "Managed cloud deployments, TestFlight and App Store releases, and CI/CD workflows with Docker, AWS, and NGINX.",
+        ],
+        tech: ["MERN", "Flutter/Dart", "Bluetooth GATT", "Docker", "AWS", "NGINX", "CI/CD"],
+      },
+      {
+        role: "Intern Software Engineer",
+        start: "Mar 2025",
+        end: "Nov 2025",
+        current: false,
+        bullets: [
+          "Built Flutter screens, a React.js admin CMS, and Zoom video consultations for a maternal healthcare mobile and web platform.",
+          "Optimized RESTful APIs and MongoDB aggregation pipelines for search, filtering, scheduling, and appointment booking.",
+          "Helped migrate a procurement vendor portal from serverless to decoupled services, and fixed critical bugs on a live enterprise platform.",
+        ],
+        tech: ["MERN", "Flutter/Dart", "MongoDB", "REST APIs", "Zoom"],
+      },
     ],
-    tech: ["MERN", "Flutter/Dart", "WebSockets", "Docker", "AWS", "NGINX", "CI/CD"],
-  },
-  {
-    role: "Intern Software Engineer",
-    company: "Virstack Pvt Ltd",
-    start: "Mar 2025",
-    end: "Nov 2025",
-    current: false,
-    bullets: [
-      "Designed and developed end-to-end features for web and mobile applications across procurement, healthcare, meditation, and AI-driven platforms, including database and full-stack development.",
-      "Engineered optimized RESTful APIs and MongoDB aggregation pipelines for search, filtering, scheduling, and data-driven workflows, improving data retrieval efficiency and application responsiveness.",
-      "Developed end-to-end features including authentication, authorization, user and profile management, scheduling, booking, content management, notifications, and third-party integrations, expanding platform functionality and improving user workflows.",
-      "Performed root cause analysis and resolved production issues across web and mobile applications, improving stability and user experience.",
-    ],
-    tech: ["MERN", "Flutter/Dart", "MongoDB", "REST APIs"],
   },
 ];

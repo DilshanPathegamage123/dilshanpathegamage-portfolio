@@ -14,32 +14,48 @@ export function Experience() {
         </Reveal>
 
         <div className="timeline">
-          {experience.map((entry, i) => (
-            <Reveal key={entry.role} delay={i * 80}>
-              <div className="tl-item">
-                <div className="tl-date">
-                  {entry.start} — {entry.current ? <span className="current">● Present</span> : entry.end}
-                </div>
-                <div className="tl-rule" />
-                <div className="tl-role">
-                  <h3>{entry.role}</h3>
-                  <div className="co">{entry.company}</div>
-                  <ul>
-                    {entry.bullets.map((bullet) => (
-                      <li key={bullet}>{bullet}</li>
-                    ))}
-                  </ul>
-                  <div className="tech">
-                    {entry.tech.map((t) => (
-                      <span key={t} className="pill">
-                        {t}
-                      </span>
-                    ))}
+          {experience.map((entry, i) => {
+            const latest = entry.roles[0];
+            const first = entry.roles[entry.roles.length - 1];
+            return (
+              <Reveal key={entry.company} delay={i * 80}>
+                <div className="tl-item">
+                  <div className="tl-date">
+                    {first.start} — {latest.current ? <span className="current">● Present</span> : latest.end}
+                  </div>
+                  <div className="tl-rule" />
+                  <div className="tl-role">
+                    <h3>{entry.company}</h3>
+                    {entry.summary && <p className="tl-summary">{entry.summary}</p>}
+                    <ol className="tl-steps">
+                      {entry.roles.map((role) => (
+                        <li key={role.role} className={role.current ? "tl-step current" : "tl-step"}>
+                          <div className="tl-step-head">
+                            <h4>{role.role}</h4>
+                            <span className="tl-step-date">
+                              {role.start} — {role.current ? "Present" : role.end}
+                            </span>
+                          </div>
+                          <ul>
+                            {role.bullets.map((bullet) => (
+                              <li key={bullet}>{bullet}</li>
+                            ))}
+                          </ul>
+                          <div className="tech">
+                            {role.tech.map((t) => (
+                              <span key={t} className="pill">
+                                {t}
+                              </span>
+                            ))}
+                          </div>
+                        </li>
+                      ))}
+                    </ol>
                   </div>
                 </div>
-              </div>
-            </Reveal>
-          ))}
+              </Reveal>
+            );
+          })}
         </div>
       </div>
     </section>

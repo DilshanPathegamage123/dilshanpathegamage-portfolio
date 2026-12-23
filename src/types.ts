@@ -1,12 +1,18 @@
-export interface ExperienceEntry {
+export interface ExperienceRole {
   role: string;
-  company: string;
-  companyUrl?: string;
   start: string;
   end: string;
   current: boolean;
   bullets: string[];
   tech: string[];
+}
+
+/** One company, with its roles listed newest first. */
+export interface ExperienceEntry {
+  company: string;
+  companyUrl?: string;
+  summary?: string;
+  roles: ExperienceRole[];
 }
 
 export interface SkillGroup {
