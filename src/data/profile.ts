@@ -15,9 +15,9 @@ export const profile = {
   heroExperienceLine: "Around 2 years of professional experience | Software development experience since 2022",
   heroFocusAreas: ["Full-Stack & Mobile Development", "AI & LLM Integration", "Cloud & DevOps"],
 
-  currentRole: "Trainee Software Engineer",
+  currentRole: "Associate Software Engineer",
   currentCompany: "Virstack Pvt Ltd",
-  currentSince: "Dec 2025",
+  currentSince: "Jul 2026",
 
   aboutBio:
     "I'm a full-stack software engineer who enjoys turning ideas into practical, production-ready solutions. I work across web, mobile, cloud, and AI, with a focus on building reliable and maintainable products.",

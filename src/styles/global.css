@@ -628,6 +628,67 @@ button {
   flex-wrap: wrap;
   margin-top: 14px;
 }
+.tl-summary {
+  color: var(--text-muted);
+  font-size: 14.5px;
+  margin-top: 4px;
+}
+/* roles within one company: a small nested timeline, newest first */
+.tl-steps {
+  list-style: none;
+  margin: 20px 0 0;
+  padding: 0;
+}
+.tl-step {
+  position: relative;
+  padding: 0 0 26px 24px;
+  border-left: 1px solid var(--border);
+}
+.tl-step:last-child {
+  padding-bottom: 0;
+  border-left-color: transparent;
+}
+.tl-step::before {
+  content: "";
+  position: absolute;
+  top: 6px;
+  left: -5px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--surface-alt);
+  border: 2px solid var(--text-muted);
+  box-sizing: border-box;
+}
+.tl-step.current::before {
+  background: var(--accent);
+  border-color: var(--accent);
+  box-shadow: 0 0 0 4px var(--accent-soft);
+}
+.tl-step-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 14px;
+}
+.tl-step-head h4 {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text);
+}
+.tl-step.current .tl-step-head h4 {
+  color: var(--accent);
+}
+.tl-step-date {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 12px;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+.tl-role .tl-step ul {
+  margin-top: 10px;
+}
 
 /* --- shared pill --- */
 .pill {
